@@ -6,6 +6,10 @@ export default function Hero() {
       <div className="container">
         <div className="hero-content">
           <div className="hero-text">
+            <div className="hero-eyebrow">
+              <span className="hero-eyebrow-dot" aria-hidden="true" />
+              22M+ Community · Enrolment Open Now
+            </div>
             <h1>
               Transform Your <span>Body</span> in 90 Days
             </h1>
@@ -26,10 +30,10 @@ export default function Hero() {
                 <strong>22M+</strong> Followers
               </span>
               <span>
-                <strong>1M</strong> on TikTok
+                <strong>90K+</strong> Lives Changed
               </span>
               <span>
-                <strong>50,000+</strong> people transformed
+                <strong>10 Yrs</strong> Experience
               </span>
             </div>
           </div>

@@ -3,16 +3,19 @@ export default function Testimonials() {
     {
       initials: "MG",
       name: "Maria G.",
+      result: "-14 kg in 90 days",
       text: "I lost 11 kilos in 4 months while still eating delicious food.",
     },
     {
       initials: "CR",
       name: "Carlos R.",
+      result: "Finally consistent",
       text: "I had zero energy. Now I train at home consistently.",
     },
     {
       initials: "AL",
       name: "Ana L.",
+      result: "-8 kg in 60 days",
       text: "I learned to manage anxiety and organize my meals.",
     },
   ];
@@ -37,6 +40,7 @@ export default function Testimonials() {
                   </div>
                 </div>
               </div>
+              <span className="testimonial-result">{testimonial.result}</span>
               <p className="testimonial-text">{testimonial.text}</p>
             </div>
           ))}
